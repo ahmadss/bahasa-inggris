@@ -21,8 +21,8 @@
    — **ON-SCREEN:** **❌ "THE" (dibaca apa adanya)** → **✅ "DHE" (satu bunyi utuh)**
 4. (27–39 dtk) *"Dan ini bukan cuma THE. KNIFE dibaca 'naif' — K-nya nggak bersuara. ISLAND dibaca 'AI-lênd' — S-nya ilang total. Nggak ada aturan 'satu huruf = satu bunyi' di English."*
    — **ON-SCREEN:** "KNIFE → naif (K diam)" lalu "ISLAND → AI-lênd (S diam)"
-5. (39–49 dtk) *"Jadi aturannya: kalau kamu BELUM yakin cara bacanya, jangan asal tebak langsung. Lebih aman EJA huruf per huruf — T, H, E — daripada ngucapin bunyi yang salah dan keterusan jadi kebiasaan susah dihilangkan."*
-   — **ON-SCREEN:** "Belum yakin? EJA: T - H - E. Jangan tebak bunyinya."
+5. (39–49 dtk) *"Jadi aturannya: kalau kamu BELUM yakin cara bacanya, jangan asal tebak langsung. Lebih aman EJA nama hurufnya satu-satu — TI, EITCH, I — daripada ngucapin bunyi yang salah dan keterusan jadi kebiasaan susah dihilangkan."*
+   — **ON-SCREEN:** "Belum yakin? EJA namanya: T (ti) – H (eitch) – E (i). Jangan tebak bunyinya."
 6. (49–58 dtk, CTA) *"Makanya di setiap kalimat contoh di seri ini selalu ada tulisan kecil di sampingnya, kayak 'Dhê biz-nês haz...' — itu PANDUAN BACA-nya, bukan terjemahan. Pakai itu terus, jangan baca Inggrisnya kayak baca Indonesia. Sekarang kita siap lanjut ke Bab 2: SET dan TURN."*
 
 **Catatan produksi:**
@@ -30,6 +30,7 @@
 - Posisi tayang: setelah Video 24 (penutup Bab 1), sebelum Video 1 Bab 2. Bisa juga di-pin/di-repost ulang tiap kali memulai bab baru, karena ini prinsip yang gampang dilupakan penonton baru.
 - Nada: tegas seperti Video 1 (bukan soal bakat) — ini video "aturan dasar", bukan video konsep tata bahasa biasa.
 - Pastikan di layar kontras jelas antara versi ❌ (dibaca huruf-demi-huruf ala Indonesia) dan ✅ (bunyi yang benar), karena ini intinya seluruh video.
+- **Penting untuk narator/editor:** di poin 5, kalau cuma ditulis "EJA: T - H - E" tanpa panduan bunyi, orang akan baca nama hurufnya pakai lafal Indonesia (te, ha, e) — persis kesalahan yang sedang dikoreksi video ini. Nama huruf dalam Bahasa Inggris dibaca TI (T), EITCH (H), I (E) — bukan TE, HA, E. Pastikan narator benar-benar mengucapkan TI-EITCH-I saat rekaman, dan teks di layar menyertakan panduan bunyinya, bukan cuma hurufnya.
 
 ---
 
